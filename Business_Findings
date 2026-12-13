@@ -1,0 +1,27 @@
+# Business questions
+- How do revenue and quantity change month by month?
+We can see in the dashboard there is an up-shift in the year 2021 as there are only 3 months. Next year we can see Feb being the lowest in sales and revenue and june being the highest. There can be multiple reasons for it. Next year 2023 is the most volatile year among the whole data as we can see there is no steadiness in the sales as well as in the revenue.
+2024 is the most steady year among all but its a dropping year as by the end of the year the sales and revenue are dropping drastically, again can have many factors like competition in the market, pricing, offers, online purchasing increasing over retail store purchasing.
+
+- How does sales revenue vary by weekday?
+We can notice on a broader path that sales hit their highest of saturdays and lowest on wednesdays. The data doesnt give us why so we have limitations but it can be due to saturday is a holiday and people go out with friends family or alone to buy stuffs so the crowd is more on saturdays than on weekdays.
+Sometimes there are higher sales on weeek days as well we can assume there can be an exclusive offer to boosts sales or public holidays on weekdays as well.
+
+- How are customer ratings distributed?
+Rating 5 being the most frequently selected rating. Ratings 4 and 5 hold approx 60% of the ratings combined of all 4 years. Rating 1 and 2 combined are 852 combined, This should not be ignored at all.
+My first step would be to examine customer feedback to identify recurring reasons for dissatisfaction. I would then segment these ratings by product, brand and geographical location to identify potential patterns.
+If sufficient feedback is unavailable, I would recommend an appropriate customer feedback initiative to understand the underlying issues.
+Based on the findings, the business could take corrective action and introduce customer retention initiatives. Finally, I would measure whether these interventions improve customer satisfaction and repeat purchase behaviour.
+
+- How does sales revenue vary across cities?
+The existing bubble map uses City for location and Total Sales for bubble size. The map supports comparison of recorded sales revenue across cities. 
+Revenue alone does not show which city performs best relative to its population, customer base or total market demand. Population-adjusted performance or market penetration would require reliable external population and market-size data.
+
+- How do brands and mobile models compare?
+Leading is total sales is apple follwed by oneplus and then samsung follwed by other brands. In Model sales apple is at the top with iphone se followed by oneplus nord and vivo y51.
+
+Project limitations
+- The dashboard describes the records available in the supplied dataset; it does not necessarily represent the full mobile-phone market.
+- City revenue is not a measure of market penetration without population or market-size denominators.
+- Rating counts do not reveal customer motivations, and written reviews were not available in the reviewed dataset.
+- Brand, model, month and weekday conclusions should be reported only after checking the final visuals and filters.
